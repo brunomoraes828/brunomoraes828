@@ -46,6 +46,6 @@ Uso inteligência artificial como apoio no desenvolvimento e sempre digo onde el
 ## 📫 Contato
 
 - E-mail: brunomoraes98_@outlook.com
-- LinkedIn: [www.linkedin.com/in/
+- LinkedIn: www.linkedin.com/in/
 bruno-xavier-moraes
-]
+
